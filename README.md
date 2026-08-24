@@ -2,7 +2,7 @@
 
 # MediCare Hospital Patient Admission System
 
-A console-based Java application built for the PROG6112 (Advanced Java) Portfolio of Evidence. MediCare Hospital is replacing its paper-based patient admission process with a system for one medical ward, covering patient records, bed allocation, and ward reporting.
+A console-based Java application built for the PROG6112 (Advanced Java) Practical Assignment 1.MediCare Hospital is replacing its paper-based patient admission process with a system for one medical ward, covering patient records, bed allocation, and ward reporting.
 
 ## Features
 
